@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(221, 100%, 96%);
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+.container {
+  width: 500px;
+  background-color: #ffff;
+  display: grid;
+  grid-template-columns: 250px 250px;
+  border-radius: 20px;
+  margin: 200px auto;
+  box-shadow: 3px 3px 30px 3px hsl(241, 100%, 89%);
+}
+
+.container .result-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-align: center;
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  padding: 30px;
+  color: #fff;
+  border-radius: 20px;
+}
+
+.container .result-card h4 {
+  color: hsl(241, 100%, 89%);
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.container .result-card .circle {
+  height: 130px;
+  width: 130px;
+  background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(256, 72%, 46%, 0));
+  border-radius: 50%;
+  margin: auto;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.container .result-card .circle .circle-content h3 {
+  font-size: 45px;
+}
+
+.container .result-card .circle .circle-content p {
+  font-size: 14px;
+  color: hsl(241, 100%, 89%);
+}
+
+.container .result-card .description h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.container .result-card .description p {
+  font-size: 14px;
+}
+
+.container .white-card {
+  padding: 30px 30px 0;
+}
+.container .white-card h4 {
+  color: hsl(224, 30%, 27%);
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.container .white-card .boxes {
+  border-radius: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.container .white-card .boxes .title {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+}
+
+.container .white-card .boxes .scores {
+  align-items: center;
+  display: flex;
+}
+
+.container .white-card .boxes .title img {
+  width: 100%;
+  margin-right: 5px;
+}
+
+.container .white-card .boxes .scores .main-score {
+  font-weight: 700;
+  color: hsl(224, 30%, 27%);
+}
+
+.container .white-card .boxes .scores .total {
+  font-weight: 500;
+  color: hsl(224, 30%, 27%, 0.5);
+}
+
+.container .white-card .reaction-box {
+  background-color: hsl(0, 100%, 67%, 0.05);
+  color: hsl(0, 100%, 67%);
+}
+
+.container .white-card .memory-box {
+  background-color: hsl(39, 100%, 56%, 0.05);
+  color: hsl(39, 100%, 56%);
+}
+
+.container .white-card .verbal-box {
+  background-color: hsl(166, 100%, 37%, 0.05);
+  color: hsl(166, 100%, 37%);
+}
+
+.container .white-card .visual-box {
+  background-color: hsl(234, 85%, 45%, 0.05);
+  color: hsl(234, 85%, 45%);
+}
+
+.container .white-card .btn {
+  border-radius: 20px;
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  background-color: hsl(224, 30%, 27%);
+  color: #ffff;
+}
+
+.container .white-card .btn:hover {
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+@media (max-width: 375px) {
+  .container {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .result-card,
+  .white-card {
+    width: 100%;
+    padding: 20px;
+    border-radius: 0;
+  }
+
+  .btn {
+    margin-bottom: 30px;
+  }
+}
